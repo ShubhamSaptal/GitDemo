@@ -10,6 +10,11 @@ public class Test {
 	{
 		
 	}
+	public void division()
+	{
+		
+	}
 
 }
+
 
